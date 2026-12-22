@@ -1,0 +1,11 @@
+{
+  "name": "course-booking-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "课时预约系统 - 全栈网站（家长/老师/管理员三端）",
+  "scripts": {
+    "start": "node --no-warnings server/index.js",
+    "dev": "node --no-warnings server/index.js"
+  },
+  "engines": { "node": ">=22.5.0" }
+}
